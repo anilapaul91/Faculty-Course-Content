@@ -1,0 +1,4 @@
+SAMPLE PLACEHOLDER
+Compiler Design - Module 3: Syntax Analysis
+
+Replace this file with the real lecture notes.

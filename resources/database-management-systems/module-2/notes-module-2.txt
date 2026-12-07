@@ -1,0 +1,4 @@
+SAMPLE PLACEHOLDER
+Database Management Systems - Module 2: Relational Model and SQL
+
+Replace this file with the real lecture notes.

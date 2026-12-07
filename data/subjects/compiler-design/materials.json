@@ -1,0 +1,164 @@
+{
+  "subject": "compiler-design",
+  "resources": [
+    {
+      "module": 1,
+      "category": "Lecture Notes",
+      "title": "Module 1 Lecture Notes (sample placeholder)",
+      "type": "Lecture Notes",
+      "format": "txt",
+      "path": "resources/compiler-design/module-1/notes-module-1.txt",
+      "description": "Placeholder notes for Introduction to Compiler Design. Replace with the real notes.",
+      "keywords": [
+        "compiler design",
+        "notes"
+      ],
+      "preview": true,
+      "download": true,
+      "added": "2026-08-11"
+    },
+    {
+      "module": 2,
+      "category": "Lecture Notes",
+      "title": "Module 2 Lecture Notes (sample placeholder)",
+      "type": "Lecture Notes",
+      "format": "txt",
+      "path": "resources/compiler-design/module-2/notes-module-2.txt",
+      "description": "Placeholder notes for Lexical Analysis. Replace with the real notes.",
+      "keywords": [
+        "compiler design",
+        "notes"
+      ],
+      "preview": true,
+      "download": true,
+      "added": "2026-09-12"
+    },
+    {
+      "module": 3,
+      "category": "Lecture Notes",
+      "title": "Module 3 Lecture Notes (sample placeholder)",
+      "type": "Lecture Notes",
+      "format": "txt",
+      "path": "resources/compiler-design/module-3/notes-module-3.txt",
+      "description": "Placeholder notes for Syntax Analysis. Replace with the real notes.",
+      "keywords": [
+        "compiler design",
+        "notes"
+      ],
+      "preview": true,
+      "download": true,
+      "added": "2026-10-13"
+    },
+    {
+      "module": 4,
+      "category": "Lecture Notes",
+      "title": "Module 4 Lecture Notes (sample placeholder)",
+      "type": "Lecture Notes",
+      "format": "txt",
+      "path": "resources/compiler-design/module-4/notes-module-4.txt",
+      "description": "Placeholder notes for Semantic Analysis and Intermediate Code Generation. Replace with the real notes.",
+      "keywords": [
+        "compiler design",
+        "notes"
+      ],
+      "preview": true,
+      "download": true,
+      "added": "2026-11-14"
+    },
+    {
+      "module": 5,
+      "category": "Lecture Notes",
+      "title": "Module 5 Lecture Notes (sample placeholder)",
+      "type": "Lecture Notes",
+      "format": "txt",
+      "path": "resources/compiler-design/module-5/notes-module-5.txt",
+      "description": "Placeholder notes for Code Optimization and Code Generation. Replace with the real notes.",
+      "keywords": [
+        "compiler design",
+        "notes"
+      ],
+      "preview": true,
+      "download": true,
+      "added": "2026-07-15"
+    },
+    {
+      "module": 1,
+      "category": "Reference Materials",
+      "title": "Sample Reference Sheet (placeholder PDF)",
+      "type": "Reference Materials",
+      "format": "pdf",
+      "path": "resources/compiler-design/module-1/reference-sheet.pdf",
+      "description": "A one-page placeholder PDF showing how PDF preview works.",
+      "keywords": [
+        "pdf",
+        "reference"
+      ],
+      "preview": true,
+      "download": true,
+      "added": "2026-08-16"
+    },
+    {
+      "module": 2,
+      "category": "Assignments",
+      "title": "Assignment 1 (sample placeholder)",
+      "type": "Assignments",
+      "format": "txt",
+      "path": "resources/compiler-design/module-2/assignment-1.txt",
+      "description": "Placeholder assignment. Replace with the real questions.",
+      "keywords": [
+        "assignment"
+      ],
+      "preview": true,
+      "download": true,
+      "added": "2026-09-17"
+    },
+    {
+      "module": 3,
+      "category": "Programs",
+      "title": "Count Tokens (sample code)",
+      "type": "Programs",
+      "format": "c",
+      "path": "resources/compiler-design/module-3/count_tokens.c",
+      "description": "Counts whitespace-separated tokens in input (starter for a lexer).",
+      "keywords": [
+        "c",
+        "code"
+      ],
+      "preview": true,
+      "download": true,
+      "added": "2026-10-18"
+    },
+    {
+      "module": 4,
+      "category": "Lab Materials",
+      "title": "Lab Materials Set 1 (sample placeholder)",
+      "type": "Lab Materials",
+      "format": "txt",
+      "path": "resources/compiler-design/module-4/practical-1.txt",
+      "description": "Placeholder practical exercises. Replace with real exercises.",
+      "keywords": [
+        "lab",
+        "practical"
+      ],
+      "preview": true,
+      "download": true,
+      "added": "2026-11-19"
+    },
+    {
+      "module": 5,
+      "category": "Question Papers",
+      "title": "Sample Question Paper Template (placeholder)",
+      "type": "Question Papers",
+      "format": "txt",
+      "path": "resources/compiler-design/module-5/question-paper-template.txt",
+      "description": "Template only. This is not an official question paper.",
+      "keywords": [
+        "question paper",
+        "exam"
+      ],
+      "preview": true,
+      "download": true,
+      "added": "2026-07-20"
+    }
+  ]
+}

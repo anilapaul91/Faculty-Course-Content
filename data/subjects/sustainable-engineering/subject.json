@@ -1,0 +1,33 @@
+{
+  "name": "Sustainable Engineering",
+  "code": "MCN201",
+  "academicYear": "2025–2026",
+  "branch": "Computer Science and Engineering",
+  "semester": "S4",
+  "scheme": "KTU 2019 Scheme (sample; verify)",
+  "shortDescription": "Sustainability concepts, environmental impact and green technologies for engineers.",
+  "description": "Sustainability concepts, environmental impact and green technologies for engineers.",
+  "note": "Sample content for development. Verify the official syllabus, scheme, code and module titles before publishing.",
+  "modules": [
+    {
+      "number": 1,
+      "name": "Introduction to Sustainability"
+    },
+    {
+      "number": 2,
+      "name": "Sustainable Development"
+    },
+    {
+      "number": 3,
+      "name": "Environmental Impact and Assessment"
+    },
+    {
+      "number": 4,
+      "name": "Sustainable Engineering Practices"
+    },
+    {
+      "number": 5,
+      "name": "Green Technologies and Applications"
+    }
+  ]
+}

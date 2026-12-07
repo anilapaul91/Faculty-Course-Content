@@ -1,0 +1,4 @@
+SAMPLE PLACEHOLDER
+Compiler Design - Module 1: Introduction to Compiler Design
+
+Replace this file with the real lecture notes.

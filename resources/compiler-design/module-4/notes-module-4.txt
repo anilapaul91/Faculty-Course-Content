@@ -1,0 +1,4 @@
+SAMPLE PLACEHOLDER
+Compiler Design - Module 4: Semantic Analysis and Intermediate Code Generation
+
+Replace this file with the real lecture notes.

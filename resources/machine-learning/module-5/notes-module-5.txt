@@ -1,0 +1,4 @@
+SAMPLE PLACEHOLDER
+Machine Learning - Module 5: Model Evaluation and Applications
+
+Replace this file with the real lecture notes.

@@ -1,0 +1,60 @@
+{
+  "years": [
+    {
+      "year": "2026–2027",
+      "branches": [
+        {
+          "name": "Computer Science and Engineering",
+          "short": "CSE",
+          "semesters": [
+            {
+              "name": "S5",
+              "subjects": [
+                {
+                  "slug": "machine-learning",
+                  "name": "Machine Learning",
+                  "code": "PCCST503",
+                  "path": "data/subjects/machine-learning/"
+                },
+                {
+                  "slug": "database-management-systems",
+                  "name": "Database Management Systems",
+                  "code": "DEMO-DBMS",
+                  "path": "data/subjects/database-management-systems/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": "2025–2026",
+      "branches": [
+        {
+          "name": "Computer Science and Engineering",
+          "short": "CSE",
+          "semesters": [
+            {
+              "name": "S4",
+              "subjects": [
+                {
+                  "slug": "compiler-design",
+                  "name": "Compiler Design",
+                  "code": "CSL411",
+                  "path": "data/subjects/compiler-design/"
+                },
+                {
+                  "slug": "sustainable-engineering",
+                  "name": "Sustainable Engineering",
+                  "code": "MCN201",
+                  "path": "data/subjects/sustainable-engineering/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

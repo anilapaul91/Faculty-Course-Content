@@ -1,0 +1,164 @@
+{
+  "subject": "database-management-systems",
+  "resources": [
+    {
+      "module": 1,
+      "category": "Lecture Notes",
+      "title": "Module 1 Lecture Notes (sample placeholder)",
+      "type": "Lecture Notes",
+      "format": "txt",
+      "path": "resources/database-management-systems/module-1/notes-module-1.txt",
+      "description": "Placeholder notes for Introduction to Database Systems. Replace with the real notes.",
+      "keywords": [
+        "database management systems",
+        "notes"
+      ],
+      "preview": true,
+      "download": true,
+      "added": "2026-08-11"
+    },
+    {
+      "module": 2,
+      "category": "Lecture Notes",
+      "title": "Module 2 Lecture Notes (sample placeholder)",
+      "type": "Lecture Notes",
+      "format": "txt",
+      "path": "resources/database-management-systems/module-2/notes-module-2.txt",
+      "description": "Placeholder notes for Relational Model and SQL. Replace with the real notes.",
+      "keywords": [
+        "database management systems",
+        "notes"
+      ],
+      "preview": true,
+      "download": true,
+      "added": "2026-09-12"
+    },
+    {
+      "module": 3,
+      "category": "Lecture Notes",
+      "title": "Module 3 Lecture Notes (sample placeholder)",
+      "type": "Lecture Notes",
+      "format": "txt",
+      "path": "resources/database-management-systems/module-3/notes-module-3.txt",
+      "description": "Placeholder notes for Database Design and Normalization. Replace with the real notes.",
+      "keywords": [
+        "database management systems",
+        "notes"
+      ],
+      "preview": true,
+      "download": true,
+      "added": "2026-10-13"
+    },
+    {
+      "module": 4,
+      "category": "Lecture Notes",
+      "title": "Module 4 Lecture Notes (sample placeholder)",
+      "type": "Lecture Notes",
+      "format": "txt",
+      "path": "resources/database-management-systems/module-4/notes-module-4.txt",
+      "description": "Placeholder notes for Transaction Management. Replace with the real notes.",
+      "keywords": [
+        "database management systems",
+        "notes"
+      ],
+      "preview": true,
+      "download": true,
+      "added": "2026-11-14"
+    },
+    {
+      "module": 5,
+      "category": "Lecture Notes",
+      "title": "Module 5 Lecture Notes (sample placeholder)",
+      "type": "Lecture Notes",
+      "format": "txt",
+      "path": "resources/database-management-systems/module-5/notes-module-5.txt",
+      "description": "Placeholder notes for Advanced Database Concepts. Replace with the real notes.",
+      "keywords": [
+        "database management systems",
+        "notes"
+      ],
+      "preview": true,
+      "download": true,
+      "added": "2026-07-15"
+    },
+    {
+      "module": 1,
+      "category": "Reference Materials",
+      "title": "Sample Reference Sheet (placeholder PDF)",
+      "type": "Reference Materials",
+      "format": "pdf",
+      "path": "resources/database-management-systems/module-1/reference-sheet.pdf",
+      "description": "A one-page placeholder PDF showing how PDF preview works.",
+      "keywords": [
+        "pdf",
+        "reference"
+      ],
+      "preview": true,
+      "download": true,
+      "added": "2026-08-16"
+    },
+    {
+      "module": 2,
+      "category": "Assignments",
+      "title": "Assignment 1 (sample placeholder)",
+      "type": "Assignments",
+      "format": "txt",
+      "path": "resources/database-management-systems/module-2/assignment-1.txt",
+      "description": "Placeholder assignment. Replace with the real questions.",
+      "keywords": [
+        "assignment"
+      ],
+      "preview": true,
+      "download": true,
+      "added": "2026-09-17"
+    },
+    {
+      "module": 3,
+      "category": "SQL Programs",
+      "title": "Student Schema (sample code)",
+      "type": "SQL Programs",
+      "format": "sql",
+      "path": "resources/database-management-systems/module-3/student_schema.sql",
+      "description": "Create and query a small student table (sample SQL).",
+      "keywords": [
+        "sql",
+        "code"
+      ],
+      "preview": true,
+      "download": true,
+      "added": "2026-10-18"
+    },
+    {
+      "module": 4,
+      "category": "MongoDB Exercises",
+      "title": "MongoDB Exercises Set 1 (sample placeholder)",
+      "type": "MongoDB Exercises",
+      "format": "txt",
+      "path": "resources/database-management-systems/module-4/practical-1.txt",
+      "description": "Placeholder practical exercises. Replace with real exercises.",
+      "keywords": [
+        "lab",
+        "practical"
+      ],
+      "preview": true,
+      "download": true,
+      "added": "2026-11-19"
+    },
+    {
+      "module": 5,
+      "category": "Question Papers",
+      "title": "Sample Question Paper Template (placeholder)",
+      "type": "Question Papers",
+      "format": "txt",
+      "path": "resources/database-management-systems/module-5/question-paper-template.txt",
+      "description": "Template only. This is not an official question paper.",
+      "keywords": [
+        "question paper",
+        "exam"
+      ],
+      "preview": true,
+      "download": true,
+      "added": "2026-07-20"
+    }
+  ]
+}

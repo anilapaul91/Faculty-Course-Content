@@ -1,0 +1,33 @@
+{
+  "name": "Compiler Design",
+  "code": "CSL411",
+  "academicYear": "2025–2026",
+  "branch": "Computer Science and Engineering",
+  "semester": "S4",
+  "scheme": "KTU 2019 Scheme (sample; verify)",
+  "shortDescription": "Phases of a compiler from lexical analysis to code generation, with lab practice.",
+  "description": "Phases of a compiler from lexical analysis to code generation, with lab practice.",
+  "note": "Sample content for development. Verify the official syllabus, scheme, code and module titles before publishing.",
+  "modules": [
+    {
+      "number": 1,
+      "name": "Introduction to Compiler Design"
+    },
+    {
+      "number": 2,
+      "name": "Lexical Analysis"
+    },
+    {
+      "number": 3,
+      "name": "Syntax Analysis"
+    },
+    {
+      "number": 4,
+      "name": "Semantic Analysis and Intermediate Code Generation"
+    },
+    {
+      "number": 5,
+      "name": "Code Optimization and Code Generation"
+    }
+  ]
+}

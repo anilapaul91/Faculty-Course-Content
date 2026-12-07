@@ -1,0 +1,4 @@
+SAMPLE PLACEHOLDER
+Database Management Systems - Module 1: Introduction to Database Systems
+
+Replace this file with the real lecture notes.

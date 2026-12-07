@@ -1,0 +1,33 @@
+{
+  "name": "Machine Learning",
+  "code": "PCCST503",
+  "academicYear": "2026–2027",
+  "branch": "Computer Science and Engineering",
+  "semester": "S5",
+  "scheme": "KTU 2024 Scheme (verify before publication)",
+  "shortDescription": "Core concepts of machine learning: data preparation, supervised and unsupervised algorithms, and model evaluation.",
+  "description": "Core concepts of machine learning: data preparation, supervised and unsupervised algorithms, and model evaluation.",
+  "note": "Sample content for development. Verify the official syllabus, scheme, code and module titles before publishing.",
+  "modules": [
+    {
+      "number": 1,
+      "name": "Introduction to Machine Learning"
+    },
+    {
+      "number": 2,
+      "name": "Data Preprocessing and Supervised Learning"
+    },
+    {
+      "number": 3,
+      "name": "Classification Algorithms"
+    },
+    {
+      "number": 4,
+      "name": "Unsupervised Learning"
+    },
+    {
+      "number": 5,
+      "name": "Model Evaluation and Applications"
+    }
+  ]
+}

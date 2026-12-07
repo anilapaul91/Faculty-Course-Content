@@ -1,0 +1,4 @@
+SAMPLE PLACEHOLDER
+Database Management Systems - Module 4: Transaction Management
+
+Replace this file with the real lecture notes.

@@ -1,0 +1,33 @@
+{
+  "name": "Database Management Systems",
+  "code": "DEMO-DBMS",
+  "academicYear": "2026–2027",
+  "branch": "Computer Science and Engineering",
+  "semester": "S5",
+  "scheme": "KTU 2024 Scheme (sample; verify)",
+  "shortDescription": "Database design, SQL, normalization, transactions and an introduction to NoSQL (MongoDB).",
+  "description": "Database design, SQL, normalization, transactions and an introduction to NoSQL (MongoDB).",
+  "note": "Sample content for development. Verify the official syllabus, scheme, code and module titles before publishing.",
+  "modules": [
+    {
+      "number": 1,
+      "name": "Introduction to Database Systems"
+    },
+    {
+      "number": 2,
+      "name": "Relational Model and SQL"
+    },
+    {
+      "number": 3,
+      "name": "Database Design and Normalization"
+    },
+    {
+      "number": 4,
+      "name": "Transaction Management"
+    },
+    {
+      "number": 5,
+      "name": "Advanced Database Concepts"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+SAMPLE PLACEHOLDER
+Compiler Design - Module 2: Lexical Analysis
+
+Replace this file with the real lecture notes.

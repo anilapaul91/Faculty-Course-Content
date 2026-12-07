@@ -1,0 +1,4 @@
+SAMPLE PLACEHOLDER
+Machine Learning - Module 1: Introduction to Machine Learning
+
+Replace this file with the real lecture notes.
